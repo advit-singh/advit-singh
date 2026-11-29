@@ -20,7 +20,7 @@
     "deletions": 2
   },
   "advit-singh/advit-singh": {
-    "total_commits": 314,
+    "total_commits": 315,
     "additions": 813,
     "deletions": 426
   },
@@ -192,6 +192,11 @@
   "advit-singh/pact": {
     "total_commits": 1,
     "additions": 0,
+    "deletions": 0
+  },
+  "advit-singh/cairn-waicy-2026": {
+    "total_commits": 2,
+    "additions": 10968,
     "deletions": 0
   }
 }
